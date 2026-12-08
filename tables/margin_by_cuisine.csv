@@ -1,0 +1,9 @@
+CuisineType,In-Store,Uber Eats,DoorDash,Self-Delivery
+Burgers,0.2742,0.0129,0.0129,0.2306
+Chicken Dishes,0.2625,-0.011,-0.011,0.2075
+Chinese,0.2644,0.0111,0.0111,0.2328
+Indian,0.263,0.0135,0.0134,0.2334
+Japanese,0.2844,0.0223,0.0223,0.2475
+Kebabs/Mediterranean,0.2507,-0.0081,-0.0081,0.2079
+Pizza,0.2701,0.007,0.007,0.2269
+Thai,0.2613,0.0159,0.0159,0.2352

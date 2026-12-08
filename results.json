@@ -1,0 +1,539 @@
+{
+ "validation_max_err": {
+  "In-Store": 0.005,
+  "Uber Eats": 0.005,
+  "DoorDash": 0.005,
+  "Self-Delivery": 0.005
+ },
+ "n_restaurants": 1696,
+ "n_missing": 0,
+ "dup_names": 1440,
+ "total_orders": 2019134,
+ "total_revenue": 77739306.80000001,
+ "total_profit": 7866305.988048548,
+ "iqr_outliers": {
+  "DoorDash": 0,
+  "In-Store": 0,
+  "Self-Delivery": 0,
+  "Uber Eats": 0
+ },
+ "min_margin": {
+  "DoorDash": -0.258,
+  "In-Store": 0.055,
+  "Self-Delivery": -0.099,
+  "Uber Eats": -0.258
+ },
+ "max_margin": {
+  "DoorDash": 0.254,
+  "In-Store": 0.541,
+  "Self-Delivery": 0.512,
+  "Uber Eats": 0.254
+ },
+ "summary": [
+  {
+   "Channel": "In-Store",
+   "Orders": 371391,
+   "Revenue": 14284378.07,
+   "COGS": 4226913.9891,
+   "OPEX": 6229046.8076,
+   "Commission": 0.0,
+   "DeliveryCost": 0.0,
+   "NetProfit": 3828417.2734,
+   "LossMakingShare": 0.0,
+   "MarginStd": 0.1199,
+   "MarginMedian": 0.347,
+   "Margin": 0.268,
+   "ProfitPerOrder": 10.3083,
+   "RevenueShare": 0.1837,
+   "ProfitShare": 0.4867,
+   "CommissionDragIndex": NaN,
+   "VolatilityScore": 0.4473
+  },
+  {
+   "Channel": "Uber Eats",
+   "Orders": 800353,
+   "Revenue": 30816371.49,
+   "COGS": 8631091.8278,
+   "OPEX": 12672810.3172,
+   "Commission": 9253981.2497,
+   "DeliveryCost": 0.0,
+   "NetProfit": 258488.0953,
+   "LossMakingShare": 0.3172,
+   "MarginStd": 0.1207,
+   "MarginMedian": 0.0465,
+   "Margin": 0.0084,
+   "ProfitPerOrder": 0.323,
+   "RevenueShare": 0.3964,
+   "ProfitShare": 0.0329,
+   "CommissionDragIndex": 0.9728,
+   "VolatilityScore": 14.3878
+  },
+  {
+   "Channel": "DoorDash",
+   "Orders": 436135,
+   "Revenue": 16789380.95,
+   "COGS": 4699249.4703,
+   "OPEX": 6898068.5939,
+   "Commission": 5040940.7673,
+   "DeliveryCost": 0.0,
+   "NetProfit": 151122.1185,
+   "LossMakingShare": 0.3172,
+   "MarginStd": 0.1207,
+   "MarginMedian": 0.0465,
+   "Margin": 0.009,
+   "ProfitPerOrder": 0.3465,
+   "RevenueShare": 0.216,
+   "ProfitShare": 0.0192,
+   "CommissionDragIndex": 0.9709,
+   "VolatilityScore": 13.4079
+  },
+  {
+   "Channel": "Self-Delivery",
+   "Orders": 411255,
+   "Revenue": 15849176.29,
+   "COGS": 4428545.4863,
+   "OPEX": 6510542.8329,
+   "Commission": 0.0,
+   "DeliveryCost": 1281809.47,
+   "NetProfit": 3628278.5008,
+   "LossMakingShare": 0.0531,
+   "MarginStd": 0.1259,
+   "MarginMedian": 0.2618,
+   "Margin": 0.2289,
+   "ProfitPerOrder": 8.8225,
+   "RevenueShare": 0.2039,
+   "ProfitShare": 0.4612,
+   "CommissionDragIndex": NaN,
+   "VolatilityScore": 0.5501
+  }
+ ],
+ "seg_margin": {
+  "Cafe": {
+   "In-Store": 0.363,
+   "Uber Eats": 0.0609,
+   "DoorDash": 0.0612,
+   "Self-Delivery": 0.2836
+  },
+  "Full-service": {
+   "In-Store": 0.1241,
+   "Uber Eats": -0.1746,
+   "DoorDash": -0.1746,
+   "Self-Delivery": 0.0408
+  },
+  "Ghost Kitchen": {
+   "In-Store": 0.4525,
+   "Uber Eats": 0.151,
+   "DoorDash": 0.1512,
+   "Self-Delivery": 0.3702
+  },
+  "QSR": {
+   "In-Store": 0.3598,
+   "Uber Eats": 0.0585,
+   "DoorDash": 0.0585,
+   "Self-Delivery": 0.281
+  }
+ },
+ "cuisine_margin": {
+  "Burgers": {
+   "In-Store": 0.2742,
+   "Uber Eats": 0.0129,
+   "DoorDash": 0.0129,
+   "Self-Delivery": 0.2306
+  },
+  "Chicken Dishes": {
+   "In-Store": 0.2625,
+   "Uber Eats": -0.011,
+   "DoorDash": -0.011,
+   "Self-Delivery": 0.2075
+  },
+  "Chinese": {
+   "In-Store": 0.2644,
+   "Uber Eats": 0.0111,
+   "DoorDash": 0.0111,
+   "Self-Delivery": 0.2328
+  },
+  "Indian": {
+   "In-Store": 0.263,
+   "Uber Eats": 0.0135,
+   "DoorDash": 0.0134,
+   "Self-Delivery": 0.2334
+  },
+  "Japanese": {
+   "In-Store": 0.2844,
+   "Uber Eats": 0.0223,
+   "DoorDash": 0.0223,
+   "Self-Delivery": 0.2475
+  },
+  "Kebabs/Mediterranean": {
+   "In-Store": 0.2507,
+   "Uber Eats": -0.0081,
+   "DoorDash": -0.0081,
+   "Self-Delivery": 0.2079
+  },
+  "Pizza": {
+   "In-Store": 0.2701,
+   "Uber Eats": 0.007,
+   "DoorDash": 0.007,
+   "Self-Delivery": 0.2269
+  },
+  "Thai": {
+   "In-Store": 0.2613,
+   "Uber Eats": 0.0159,
+   "DoorDash": 0.0159,
+   "Self-Delivery": 0.2352
+  }
+ },
+ "sub_margin": {
+  "CBD": {
+   "In-Store": 0.2635,
+   "Uber Eats": 0.0032,
+   "DoorDash": 0.004,
+   "Self-Delivery": 0.2208
+  },
+  "North Shore": {
+   "In-Store": 0.2662,
+   "Uber Eats": 0.0084,
+   "DoorDash": 0.0105,
+   "Self-Delivery": 0.2282
+  },
+  "South Auckland": {
+   "In-Store": 0.266,
+   "Uber Eats": 0.0092,
+   "DoorDash": 0.0094,
+   "Self-Delivery": 0.234
+  },
+  "West Auckland": {
+   "In-Store": 0.2751,
+   "Uber Eats": 0.0118,
+   "DoorDash": 0.0114,
+   "Self-Delivery": 0.231
+  }
+ },
+ "loss_share_segment": {
+  "Cafe": {
+   "In-Store": 0.0,
+   "Uber Eats": 0.083,
+   "DoorDash": 0.083,
+   "Self-Delivery": 0.0
+  },
+  "Full-service": {
+   "In-Store": 0.0,
+   "Uber Eats": 1.0,
+   "DoorDash": 1.0,
+   "Self-Delivery": 0.199
+  },
+  "Ghost Kitchen": {
+   "In-Store": 0.0,
+   "Uber Eats": 0.0,
+   "DoorDash": 0.0,
+   "Self-Delivery": 0.0
+  },
+  "QSR": {
+   "In-Store": 0.0,
+   "Uber Eats": 0.081,
+   "DoorDash": 0.081,
+   "Self-Delivery": 0.0
+  }
+ },
+ "seg_info": {
+  "Cafe": {
+   "n": 504,
+   "COGS": 0.241,
+   "OPEX": 0.398,
+   "InStoreShare": 0.232,
+   "AOV": 38.621,
+   "Orders": 1193.899,
+   "Contribution": 0.361
+  },
+  "Full-service": {
+   "n": 452,
+   "COGS": 0.375,
+   "OPEX": 0.5,
+   "InStoreShare": 0.347,
+   "AOV": 38.182,
+   "Orders": 1312.04,
+   "Contribution": 0.125
+  },
+  "Ghost Kitchen": {
+   "n": 197,
+   "COGS": 0.276,
+   "OPEX": 0.271,
+   "InStoreShare": 0.066,
+   "AOV": 38.527,
+   "Orders": 1059.741,
+   "Contribution": 0.453
+  },
+  "QSR": {
+   "n": 543,
+   "COGS": 0.239,
+   "OPEX": 0.402,
+   "InStoreShare": 0.176,
+   "AOV": 38.696,
+   "Orders": 1133.698,
+   "Contribution": 0.359
+  }
+ },
+ "seg_profit": {
+  "Cafe": {
+   "In-Store": 1575843.0,
+   "Uber Eats": 560848.0,
+   "DoorDash": 307280.0,
+   "Self-Delivery": 1326730.0
+  },
+  "Full-service": {
+   "In-Store": 722608.0,
+   "Uber Eats": -1424669.0,
+   "DoorDash": -770901.0,
+   "Self-Delivery": 171183.0
+  },
+  "Ghost Kitchen": {
+   "In-Store": 226175.0,
+   "Uber Eats": 547773.0,
+   "DoorDash": 301233.0,
+   "Self-Delivery": 707884.0
+  },
+  "QSR": {
+   "In-Store": 1303790.0,
+   "Uber Eats": 574536.0,
+   "DoorDash": 313510.0,
+   "Self-Delivery": 1422481.0
+  }
+ },
+ "corr_opex_instoreshare": 0.603,
+ "share_agg_orders": 0.6123853097417011,
+ "share_agg_revenue": 0.6123768579835085,
+ "share_agg_profit": 0.052071482402456,
+ "be_comm_mean": 0.308,
+ "be_comm_below_actual_share": 0.31721698113207547,
+ "be_comm_by_segment": {
+  "Cafe": 0.361,
+  "Full-service": 0.125,
+  "Ghost Kitchen": 0.453,
+  "QSR": 0.359
+ },
+ "be_comm_below_actual_by_segment": {
+  "Cafe": 0.083,
+  "Full-service": 1.0,
+  "Ghost Kitchen": 0.0,
+  "QSR": 0.081
+ },
+ "be_dc_vs_agg_mean": 11.56,
+ "be_dc_vs_agg_min": 8.04,
+ "actual_dc_max": 5.31,
+ "actual_dc_mean": 3.12,
+ "sd_beats_agg_share": 1.0,
+ "sd_roi_median": 2.69,
+ "sd_roi_min": 0.62,
+ "sd_roi_max": 15.64,
+ "sd_loss_share": 0.05306603773584906,
+ "sd_vs_inst_ppo_gap": 1.49,
+ "radius_corr_cost": 1.0,
+ "comm_sens": [
+  {
+   "delta": -0.1,
+   "UE_profit": 3340125.2443,
+   "DD_profit": 1830060.2135,
+   "UE_margin": 0.1084,
+   "avg_comm": 0.2003
+  },
+  {
+   "delta": -0.08,
+   "UE_profit": 2723797.8145,
+   "DD_profit": 1494272.5945,
+   "UE_margin": 0.0884,
+   "avg_comm": 0.2203
+  },
+  {
+   "delta": -0.06,
+   "UE_profit": 2107470.3847,
+   "DD_profit": 1158484.9755,
+   "UE_margin": 0.0684,
+   "avg_comm": 0.2403
+  },
+  {
+   "delta": -0.04,
+   "UE_profit": 1491142.9549,
+   "DD_profit": 822697.3565,
+   "UE_margin": 0.0484,
+   "avg_comm": 0.2603
+  },
+  {
+   "delta": -0.02,
+   "UE_profit": 874815.5251,
+   "DD_profit": 486909.7375,
+   "UE_margin": 0.0284,
+   "avg_comm": 0.2803
+  },
+  {
+   "delta": 0.0,
+   "UE_profit": 258488.0953,
+   "DD_profit": 151122.1185,
+   "UE_margin": 0.0084,
+   "avg_comm": 0.3003
+  },
+  {
+   "delta": 0.02,
+   "UE_profit": -357839.3345,
+   "DD_profit": -184665.5005,
+   "UE_margin": -0.0116,
+   "avg_comm": 0.3203
+  },
+  {
+   "delta": 0.04,
+   "UE_profit": -974166.7643,
+   "DD_profit": -520453.1195,
+   "UE_margin": -0.0316,
+   "avg_comm": 0.3403
+  },
+  {
+   "delta": 0.06,
+   "UE_profit": -1590494.1941,
+   "DD_profit": -856240.7385,
+   "UE_margin": -0.0516,
+   "avg_comm": 0.3603
+  },
+  {
+   "delta": 0.08,
+   "UE_profit": -2206821.6239,
+   "DD_profit": -1192028.3575,
+   "UE_margin": -0.0716,
+   "avg_comm": 0.3803
+  },
+  {
+   "delta": 0.1,
+   "UE_profit": -2823149.0537,
+   "DD_profit": -1527815.9765,
+   "UE_margin": -0.0916,
+   "avg_comm": 0.4003
+  }
+ ],
+ "dc_sens": [
+  {
+   "mult": 0.5,
+   "SD_profit": 4269183.2358,
+   "SD_margin": 0.2694,
+   "SD_loss_share": 0.0006
+  },
+  {
+   "mult": 1.0,
+   "SD_profit": 3628278.5008,
+   "SD_margin": 0.2289,
+   "SD_loss_share": 0.0531
+  },
+  {
+   "mult": 1.5,
+   "SD_profit": 2987373.7658,
+   "SD_margin": 0.1885,
+   "SD_loss_share": 0.1262
+  },
+  {
+   "mult": 2.0,
+   "SD_profit": 2346469.0308,
+   "SD_margin": 0.148,
+   "SD_loss_share": 0.1851
+  },
+  {
+   "mult": 3.0,
+   "SD_profit": 1064659.5608,
+   "SD_margin": 0.0672,
+   "SD_loss_share": 0.3467
+  },
+  {
+   "mult": 4.0,
+   "SD_profit": -217149.9092,
+   "SD_margin": -0.0137,
+   "SD_loss_share": 0.5318
+  }
+ ],
+ "comm_minus5_gain": 2380287.6219999995,
+ "comm_minus5_agg_loss_share": {
+  "Uber Eats": 0.2670990566037736,
+  "DoorDash": 0.2670990566037736
+ },
+ "mix": {
+  "0.1": [
+   7866306.13,
+   8911247.8797
+  ],
+  "0.2": [
+   7866306.13,
+   9956189.6294
+  ],
+  "0.3": [
+   7866306.13,
+   11001131.379099999
+  ],
+  "0.5": [
+   7866306.13,
+   13091014.8785
+  ]
+ },
+ "tail_loss_agg": 2231190.9780549714,
+ "gain_agg_profitable": 2640801.1918839756,
+ "fs_agg_profit": -2195569.654821274,
+ "fs_agg_revenue": 12572977.82,
+ "vol": [
+  {
+   "Channel": "In-Store",
+   "mean": 0.3082,
+   "std": 0.1199,
+   "min": 0.0546,
+   "max": 0.5412,
+   "CV": 0.389,
+   "P(loss)": 0.0
+  },
+  {
+   "Channel": "Uber Eats",
+   "mean": 0.0079,
+   "std": 0.1207,
+   "min": -0.2582,
+   "max": 0.2541,
+   "CV": 15.2302,
+   "P(loss)": 0.3172
+  },
+  {
+   "Channel": "DoorDash",
+   "mean": 0.0079,
+   "std": 0.1207,
+   "min": -0.2582,
+   "max": 0.2541,
+   "CV": 15.2302,
+   "P(loss)": 0.3172
+  },
+  {
+   "Channel": "Self-Delivery",
+   "mean": 0.226,
+   "std": 0.1259,
+   "min": -0.099,
+   "max": 0.512,
+   "CV": 0.5573,
+   "P(loss)": 0.0531
+  }
+ ],
+ "seg_vol": {
+  "Cafe": {
+   "In-Store": 0.037,
+   "Uber Eats": 0.042,
+   "DoorDash": 0.042,
+   "Self-Delivery": 0.052
+  },
+  "Full-service": {
+   "In-Store": 0.033,
+   "Uber Eats": 0.036,
+   "DoorDash": 0.036,
+   "Self-Delivery": 0.049
+  },
+  "Ghost Kitchen": {
+   "In-Store": 0.044,
+   "Uber Eats": 0.048,
+   "DoorDash": 0.048,
+   "Self-Delivery": 0.056
+  },
+  "QSR": {
+   "In-Store": 0.037,
+   "Uber Eats": 0.041,
+   "DoorDash": 0.041,
+   "Self-Delivery": 0.054
+  }
+ }
+}

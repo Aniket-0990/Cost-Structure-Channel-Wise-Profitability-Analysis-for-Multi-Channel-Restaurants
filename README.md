@@ -74,6 +74,6 @@ Python · pandas · NumPy · Matplotlib · Seaborn · Plotly · Streamlit · Jup
 - Uber Eats and DoorDash share one commission rate, so their margins are identical
 
 ## Author
-Your Name · [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+Aniket Pandit · [GitHub](https://github.com/your-username)
 
 *Dataset: SkyCity Auckland Restaurants & Bars (Unified Mentor project data).*

@@ -4,8 +4,6 @@ An end-to-end data science project that shows **which sales channel actually mak
 
 > **Key idea:** high order volume does not guarantee profit. Unit economics and margin discipline matter more than sales growth.
 
-![Channel comparison](figures/01_channel_comparison.png)
-
 ## Problem
 Restaurants have detailed cost data but no side-by-side view of channel profitability. They often scale low-margin channels, such as delivery platforms with high commission, without realising it.
 
